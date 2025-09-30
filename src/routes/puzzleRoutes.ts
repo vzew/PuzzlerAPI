@@ -3,7 +3,7 @@ import { PuzzleController } from "../controllers/puzzleController.js";
 
 export const PuzzleRoutes = Router();
 
-PuzzleRoutes.get('/listCategories', PuzzleController.getCategories);
-PuzzleRoutes.get('/randomPuzzle', PuzzleController.getRandomPuzzle);
-PuzzleRoutes.get('/puzzleByCategory/:category', PuzzleController.getRandomPuzzleByCategory);
+PuzzleRoutes.get('/', PuzzleController.getRandomPuzzle);
+PuzzleRoutes.get('/categories', PuzzleController.getCategories);
+PuzzleRoutes.get('/:category', PuzzleController.getRandomPuzzleByCategory);
 
