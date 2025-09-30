@@ -11,9 +11,9 @@ interface CategoryResponse {
   questionObj: Question;
 }
 
-export async function getCategories(): Promise<string> {
+export async function getCategories(): Promise<string[]> {
   const categories = Object.keys(puzzles);
-  return categories.join(', ');
+  return categories;
 }
 
 export async function getRandomQuestionFromAnyCategory(): Promise<CategoryResponse> {
