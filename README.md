@@ -41,7 +41,7 @@ API simples e leve para manipulação de puzzles. Feita com TypeScript e Express
 ## 📖 Endpoints
 
 
-### 📥 `GET /puzzle/randomPuzzle`
+### 📥 `GET /api/`
 
 - **Descrição:** Retorna um puzzle aleatório.
 - **Resposta:**
@@ -61,7 +61,7 @@ API simples e leve para manipulação de puzzles. Feita com TypeScript e Express
 
 ---
 
-### 📥 `GET /puzzle/puzzleByCategory/:category`
+### 📥 `GET /api/:category`
 
 - **Descrição:** Retorna um puzzle aleatório de uma categoria especifica.
 - **Resposta:**
@@ -82,22 +82,14 @@ API simples e leve para manipulação de puzzles. Feita com TypeScript e Express
   
 ---
 
-### 📥 `GET /puzzle/listCategories`
+### 📥 `GET /api/categories`
 
 - **Descrição:** Retorna todas as categorias.
 - **Resposta:**
   ```json
-  "general, mathematics, technology, literature, geography, history, science, music, ..."
+  ["general, mathematics, technology, literature, geography, history, science, music, ..."]
   ```
 ---
 
-## 🎨 Tema claro e escuro disponível na documentação web ✨
-
-A documentação HTML personalizada acompanha tema light/dark inspirado no layout abaixo:
-
-- 📃 Light Mode: suave e clean.
-- 🌑 Dark Mode: ideal pra noite.
-
----
 
 > Feito com 💙 por [hax](https://github.com/6hax).
