@@ -1,7 +1,7 @@
 {
   "name": "puzzleApi",
   "version": "1.0.0",
-  "github": "https://github.com/slyhax/puzzleApi",
+  "github": "https://github.com/vzew/PuzzlerAPI",
   "description": "simple puzzle Api in TS and Express",
   "type": "module",
   "main": "dist/index.js",

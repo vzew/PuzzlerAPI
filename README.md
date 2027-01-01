@@ -17,8 +17,8 @@ API simples e leve para manipulação de puzzles. Feita com TypeScript e Express
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/6hax/puzzleApi.git
-   cd puzzleApi
+   git clone https://github.com/vzew/PuzzlerAPI.git
+   cd PuzzlerAPI
    ```
 
 2. Instale as dependências:
@@ -92,4 +92,4 @@ API simples e leve para manipulação de puzzles. Feita com TypeScript e Express
 ---
 
 
-> Feito com 💙 por [hax](https://github.com/6hax).
+> Feito com 💙 por [hax](https://github.com/vzew).
